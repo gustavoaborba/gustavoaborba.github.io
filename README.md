@@ -1,6 +1,6 @@
 # Portfólio — Gustavo Almeida Borba
 
-Site de portfólio pessoal bilíngue (**PT-BR / EN**) desenvolvido para apresentar minha trajetória na graduação em Ciência da Computação na CESAR School, meus interesses profissionais, habilidades técnicas, projetos e canais de contato.
+Site de portfólio bilíngue (**PT-BR / EN**) desenvolvido para apresentar minha trajetória na graduação em Ciência da Computação na CESAR School, meus interesses profissionais, habilidades técnicas, projetos e canais de contato.
 
 ## Sobre o Projeto
 
