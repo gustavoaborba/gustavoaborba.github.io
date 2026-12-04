@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title.projects">Gustavo Almeida Borba | Projetos</title>
+    <link rel="stylesheet" href="css/extends.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <script>
+        const savedTheme = localStorage.getItem("theme");
+        if (savedTheme) document.documentElement.setAttribute("data-theme", savedTheme);
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar__content max-width mb-0">
+            <a href="index.html">
+                <img src="assets/logo-gustavoalmb(1).png" alt="Gustavo Almeida Borba">
+            </a>
+            <ul class="navbar__links">
+                <li><a href="index.html" data-i18n="nav.home">Início</a></li>
+                <li><a href="sobre.html" data-i18n="nav.about">Sobre</a></li>
+                <li><a href="habilidades.html" data-i18n="nav.skills">Habilidades</a></li>
+                <li><a href="projetos.html" data-i18n="nav.projects">Projetos</a></li>
+                <li><a href="contato.html" data-i18n="nav.contact">Contato</a></li>
+            </ul>
+            <div class="navbar__actions">
+                <button type="button" id="theme-toggle" class="nav-toggle">Claro</button>
+                <button type="button" id="lang-toggle" class="nav-toggle">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="projects" class="projects max-width">
+        <div class="projects__header">
+            <h2 class="projects__title secondary-title" data-i18n="projects.title">Projetos</h2>
+            <p class="projects__subtitle" data-i18n="projects.subtitle">Alguns dos meus principais projetos</p>
+        </div>
+
+        <div class="projects__grid">
+            <article class="project-card">
+                <div class="project-card__image">
+                    <img src="assets/noisylight.png" alt="NoisyLight">
+                </div>
+                <div class="project-card__body">
+                    <p class="project-card__meta">CESAR School · 2026</p>
+                    <h3 class="project-card__name">
+                        <a
+                            href="https://github.com/TiagoOEmilio/Noisy-light"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-card__link"
+                        >
+                            NoisyLight
+                        </a>
+                    </h3>
+                    <p class="project-card__desc" data-i18n="proj1.desc">
+                        Protótipo de semáforo acessível que combina sinais sonoros, vibração e recursos visuais para tornar a travessia de pedestres mais segura e inclusiva, especialmente para pessoas com deficiência visual.
+                    </p>
+                    <ul class="project-card__tags">
+                        <li class="project-tag">C++</li>
+                        <li class="project-tag">Arduino</li>
+                        <li class="project-tag" data-i18n="tag.team">Trabalho em equipe</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-card__image">
+                    <img src="assets/sacreddungeons.png" alt="Sacred Dungeons">
+                </div>
+                <div class="project-card__body">
+                    <p class="project-card__meta">CESAR School · 2026</p>
+                    <h3 class="project-card__name">
+                        <a
+                            href="https://github.com/LucasCalumbi2/Sacred-Dungeons-game"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-card__link"
+                        >
+                            Sacred Dungeons
+                        </a>
+                    </h3>
+                    <p class="project-card__desc" data-i18n="proj2.desc">
+                        Sacred Dungeons conta a história de um padre que após se cansar da corrupção do mundo, parte em uma aventura para derrotar o Rei demônio, porém algo inesperado muda o rumo da história.
+                    </p>
+                    <ul class="project-card__tags">
+                        <li class="project-tag">Bitsy</li>
+                        <li class="project-tag" data-i18n="tag.team">Trabalho em equipe</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-card__image">
+                    <img src="assets/pexels-technobulka-10816120.jpg" alt="SentinelaLog">
+                </div>
+                <div class="project-card__body">
+                    <p class="project-card__meta">CESAR School · 2026</p>
+                    <h3 class="project-card__name">
+                        <a
+                            href="https://github.com/Steven794/Projeto_Python"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-card__link"
+                        >
+                            SentinelaLog
+                        </a>
+                    </h3>
+                    <p class="project-card__desc" data-i18n="proj3.desc">
+                        Sistema desenvolvido em Python para monitorar acessos em um ambiente computacional, registrar tentativas de login e identificar atividades suspeitas por meio da análise de logs, contribuindo para a segurança e o controle de usuários.
+                    </p>
+                    <ul class="project-card__tags">
+                        <li class="project-tag">Python</li>
+                        <li class="project-tag" data-i18n="tag.team">Trabalho em equipe</li>
+                    </ul>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <script src="scripts/index.js"></script>
+</body>
+</html>

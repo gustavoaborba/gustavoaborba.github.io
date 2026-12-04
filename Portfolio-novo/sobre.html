@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title.about">Gustavo Almeida Borba | Sobre</title>
+    <link rel="stylesheet" href="css/extends.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <script>
+        const savedTheme = localStorage.getItem("theme");
+        if (savedTheme) document.documentElement.setAttribute("data-theme", savedTheme);
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar__content max-width mb-0">
+            <a href="index.html">
+                <img src="assets/logo-gustavoalmb(1).png" alt="Gustavo Almeida Borba">
+            </a>
+            <ul class="navbar__links">
+                <li><a href="index.html" data-i18n="nav.home">Início</a></li>
+                <li><a href="sobre.html" data-i18n="nav.about">Sobre</a></li>
+                <li><a href="habilidades.html" data-i18n="nav.skills">Habilidades</a></li>
+                <li><a href="projetos.html" data-i18n="nav.projects">Projetos</a></li>
+                <li><a href="contato.html" data-i18n="nav.contact">Contato</a></li>
+            </ul>
+            <div class="navbar__actions">
+                <button type="button" id="theme-toggle" class="nav-toggle">Claro</button>
+                <button type="button" id="lang-toggle" class="nav-toggle">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about" class="about max-width">
+        <div class="about__header">
+            <h2 class="about__title secondary-title" data-i18n="about.title">Sobre mim</h2>
+            <p class="about__subtitle" data-i18n="about.subtitle">Quem sou eu e o que move a minha rotina</p>
+        </div>
+
+        <div class="about__grid">
+            <article class="about-card about-card--main">
+                <span class="about-card__tag" data-i18n="about.card1.tag">Formação &amp; Tecnologia</span>
+                <h3 class="about-card__heading" data-i18n="about.card1.heading">Quem sou eu?</h3>
+                <p class="about-card__text" data-i18n="about.card1.p1">
+                    Estudante de Ciência da Computação no primeiro período da CESAR School, apaixonado por tecnologia e sempre em busca de novos desafios práticos.
+                </p>
+                <p class="about-card__text" data-i18n="about.card1.p2">
+                    Gosto de entender como os sistemas funcionam por baixo dos panos e de construir soluções úteis, seja em protótipos com hardware e acessibilidade, jogos ou análise de segurança e logs.
+                </p>
+
+                <div class="about-highlights">
+                    <div class="about-highlight">
+                        <span class="about-highlight__label" data-i18n="about.hl1.label">Instituição</span>
+                        <strong class="about-highlight__value">CESAR School</strong>
+                    </div>
+                    <div class="about-highlight">
+                        <span class="about-highlight__label" data-i18n="about.hl2.label">Curso</span>
+                        <strong class="about-highlight__value" data-i18n="about.hl2.value">Ciência da Computação</strong>
+                    </div>
+                    <div class="about-highlight">
+                        <span class="about-highlight__label" data-i18n="about.hl3.label">Foco</span>
+                        <strong class="about-highlight__value" data-i18n="about.hl3.value">Código, Hardware &amp; Segurança</strong>
+                    </div>
+                </div>
+            </article>
+
+            <article class="about-card about-card--side">
+                <span class="about-card__tag" data-i18n="about.card2.tag">Fora das telas</span>
+                <h3 class="about-card__heading" data-i18n="about.card2.heading">Rotina &amp; Mentalidade</h3>
+                <p class="about-card__text" data-i18n="about.card2.p1">
+                    No meu tempo livre, sou competidor de jiu-jitsu, gosto muito de jogos e faço musculação. O tatame e o treino ensinam consistência, paciência e estratégia sob pressão — valores que levo direto para os projetos em equipa.
+                </p>
+
+                <ul class="about-lifestyle-tags">
+                    <li class="about-pill" data-i18n="about.pill1">Jiu-Jitsu Competidor</li>
+                    <li class="about-pill" data-i18n="about.pill2">Musculação</li>
+                    <li class="about-pill" data-i18n="about.pill3">Jogos</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <script src="scripts/index.js"></script>
+</body>
+</html>
